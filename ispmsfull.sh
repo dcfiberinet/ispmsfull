@@ -6,7 +6,7 @@
 #
 # Run it ON THE ISP SERVER (the Ubuntu machine), as root:
 #
-#     curl -fsSL https://raw.githubusercontent.com/dcfiberinet/ispmansol/main/ispmansol.sh | sudo bash
+#     curl -fsSL https://raw.githubusercontent.com/dcfiberinet/ispmsfull/main/ispmsfull.sh | sudo bash
 #
 #   or download it first, then run:
 #
